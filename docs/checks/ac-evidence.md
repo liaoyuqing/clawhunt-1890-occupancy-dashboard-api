@@ -26,6 +26,8 @@
 反例对照：若误把 82 个共享空间工位算进分母，得 110 / 206 = 0.5340，与 0.8871 明显不同。
 用例 `test_rate_equals_manual_division` 同时断言 0.8871 与 0.5340 两个值，确保口径不是碰巧对上。
 
+用例规模：`tests/test_ac1_occupancy_rate.py` 9 个、`tests/test_ac2_floor_balance.py` 10 个、`tests/test_ac3_expiry_buckets.py` 27 个（含 12 个 delta 的参数化展开），三文件合计 46 个。
+
 补充：夹具里有 2 条挂在共享空间单元上的 ACTIVE 租约（多功能厅 40 工位 + 会议室 12 工位，合计 52 工位），
 用例 `test_name_it_counts_shared_room_lease_as_zero` 断言这 52 个工位既不在分子也不在分母。
 
