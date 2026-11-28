@@ -1,0 +1,401 @@
+{
+  "site": {
+    "site_id": "0b1f2c3d-0000-4000-8000-000000000001",
+    "name": "虚构会员空间·示范店",
+    "org_id": "0b1f2c3d-0000-4000-8000-0000000000aa",
+    "city": "虚构市"
+  },
+  "floors": [
+    {
+      "floor_id": "f2",
+      "code": "2F",
+      "name": "二层",
+      "level": 2
+    },
+    {
+      "floor_id": "f3",
+      "code": "3F",
+      "name": "三层",
+      "level": 3
+    },
+    {
+      "floor_id": "f4",
+      "code": "4F",
+      "name": "四层（共享配套）",
+      "level": 4
+    },
+    {
+      "floor_id": "f5",
+      "code": "5F",
+      "name": "五层",
+      "level": 5
+    },
+    {
+      "floor_id": "f6",
+      "code": "6F",
+      "name": "六层",
+      "level": 6
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "u-201",
+      "floor_id": "f2",
+      "code": "P-2A",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 4
+    },
+    {
+      "unit_id": "u-202",
+      "floor_id": "f2",
+      "code": "P-2B",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 6
+    },
+    {
+      "unit_id": "u-203",
+      "floor_id": "f2",
+      "code": "P-2C",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 8
+    },
+    {
+      "unit_id": "u-204",
+      "floor_id": "f2",
+      "code": "D-2",
+      "space_type": "OPEN_DESK",
+      "capacity": 24
+    },
+    {
+      "unit_id": "u-301",
+      "floor_id": "f3",
+      "code": "P-3A",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 6
+    },
+    {
+      "unit_id": "u-302",
+      "floor_id": "f3",
+      "code": "P-3B",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 12
+    },
+    {
+      "unit_id": "u-303",
+      "floor_id": "f3",
+      "code": "D-3",
+      "space_type": "OPEN_DESK",
+      "capacity": 20
+    },
+    {
+      "unit_id": "u-401",
+      "floor_id": "f4",
+      "code": "M-4A",
+      "space_type": "MEETING_ROOM",
+      "capacity": 12
+    },
+    {
+      "unit_id": "u-402",
+      "floor_id": "f4",
+      "code": "N-4A",
+      "space_type": "NEGOTIATION_ROOM",
+      "capacity": 6
+    },
+    {
+      "unit_id": "u-403",
+      "floor_id": "f4",
+      "code": "H-4A",
+      "space_type": "MULTI_FUNCTION_HALL",
+      "capacity": 60
+    },
+    {
+      "unit_id": "u-404",
+      "floor_id": "f4",
+      "code": "R-4A",
+      "space_type": "RECORDING_BOOTH",
+      "capacity": 4
+    },
+    {
+      "unit_id": "u-501",
+      "floor_id": "f5",
+      "code": "P-5A",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 10
+    },
+    {
+      "unit_id": "u-502",
+      "floor_id": "f5",
+      "code": "P-5B",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 8
+    },
+    {
+      "unit_id": "u-503",
+      "floor_id": "f5",
+      "code": "D-5",
+      "space_type": "OPEN_DESK",
+      "capacity": 16
+    },
+    {
+      "unit_id": "u-601",
+      "floor_id": "f6",
+      "code": "P-6A",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 4
+    },
+    {
+      "unit_id": "u-602",
+      "floor_id": "f6",
+      "code": "P-6B",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 6
+    },
+    {
+      "unit_id": "u-603",
+      "floor_id": "f6",
+      "code": "P-6C",
+      "space_type": "PRIVATE_OFFICE",
+      "capacity": 8,
+      "deleted_at": "2026-10-01"
+    }
+  ],
+  "members": [
+    {
+      "member_id": "m-01",
+      "display_code": "MB-0001",
+      "industry": "智能制造"
+    },
+    {
+      "member_id": "m-02",
+      "display_code": "MB-0002",
+      "industry": "工业设计"
+    },
+    {
+      "member_id": "m-03",
+      "display_code": "MB-0003",
+      "industry": "供应链服务"
+    },
+    {
+      "member_id": "m-04",
+      "display_code": "MB-0004",
+      "industry": "软件与信息服务"
+    },
+    {
+      "member_id": "m-05",
+      "display_code": "MB-0005",
+      "industry": "检测认证"
+    },
+    {
+      "member_id": "m-06",
+      "display_code": "MB-0006",
+      "industry": "跨境电商"
+    },
+    {
+      "member_id": "m-07",
+      "display_code": "MB-0007",
+      "industry": "新能源"
+    }
+  ],
+  "leases": [
+    {
+      "lease_id": "L-1001",
+      "unit_id": "u-201",
+      "member_id": "m-01",
+      "seats": 4,
+      "start_date": "2025-01-01",
+      "end_date": "2026-12-15",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1002",
+      "unit_id": "u-202",
+      "member_id": "m-02",
+      "seats": 6,
+      "start_date": "2026-03-01",
+      "end_date": "2027-02-28",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1003",
+      "unit_id": "u-203",
+      "member_id": "m-03",
+      "seats": 8,
+      "start_date": "2026-01-01",
+      "end_date": "2026-11-15",
+      "status": "ENDED"
+    },
+    {
+      "lease_id": "L-1004",
+      "unit_id": "u-203",
+      "member_id": "m-03",
+      "seats": 8,
+      "start_date": "2026-11-16",
+      "end_date": "2027-11-15",
+      "status": "ACTIVE",
+      "renewal_of": "L-1003"
+    },
+    {
+      "lease_id": "L-1005",
+      "unit_id": "u-204",
+      "member_id": "m-04",
+      "seats": 10,
+      "start_date": "2025-06-01",
+      "end_date": "2026-12-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1006",
+      "unit_id": "u-204",
+      "member_id": "m-05",
+      "seats": 6,
+      "start_date": "2026-04-01",
+      "end_date": "2027-03-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1007",
+      "unit_id": "u-204",
+      "member_id": "m-06",
+      "seats": 5,
+      "start_date": "2026-12-01",
+      "end_date": "2027-11-30",
+      "status": "RESERVED",
+      "reserved_on": "2026-11-01"
+    },
+    {
+      "lease_id": "L-1008",
+      "unit_id": "u-301",
+      "member_id": "m-02",
+      "seats": 6,
+      "start_date": "2026-02-01",
+      "end_date": "2027-01-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1009",
+      "unit_id": "u-302",
+      "member_id": "m-07",
+      "seats": 8,
+      "start_date": "2025-09-01",
+      "end_date": "2026-12-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1010",
+      "unit_id": "u-302",
+      "member_id": "m-01",
+      "seats": 4,
+      "start_date": "2026-07-01",
+      "end_date": "2027-06-30",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1011",
+      "unit_id": "u-303",
+      "member_id": "m-04",
+      "seats": 12,
+      "start_date": "2026-05-01",
+      "end_date": "2027-04-30",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1012",
+      "unit_id": "u-303",
+      "member_id": "m-05",
+      "seats": 4,
+      "start_date": "2026-08-01",
+      "end_date": "2026-12-20",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1013",
+      "unit_id": "u-501",
+      "member_id": "m-03",
+      "seats": 10,
+      "start_date": "2026-01-01",
+      "end_date": "2027-12-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1014",
+      "unit_id": "u-502",
+      "member_id": "m-06",
+      "seats": 8,
+      "start_date": "2026-02-15",
+      "end_date": "2027-02-15",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1015",
+      "unit_id": "u-503",
+      "member_id": "m-07",
+      "seats": 16,
+      "start_date": "2026-03-01",
+      "end_date": "2028-02-29",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1016",
+      "unit_id": "u-601",
+      "member_id": "m-01",
+      "seats": 4,
+      "start_date": "2026-09-01",
+      "end_date": "2027-08-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1017",
+      "unit_id": "u-602",
+      "member_id": "m-02",
+      "seats": 4,
+      "start_date": "2026-10-01",
+      "end_date": "2027-09-30",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1018",
+      "unit_id": "u-601",
+      "member_id": "m-05",
+      "seats": 2,
+      "start_date": "2026-01-01",
+      "end_date": "2026-08-31",
+      "status": "ENDED"
+    },
+    {
+      "lease_id": "L-1019",
+      "unit_id": "u-502",
+      "member_id": "m-03",
+      "seats": 6,
+      "start_date": "2025-11-01",
+      "end_date": "2026-06-30",
+      "status": "TERMINATED"
+    },
+    {
+      "lease_id": "L-1020",
+      "unit_id": "u-603",
+      "member_id": "m-06",
+      "seats": 6,
+      "start_date": "2026-01-01",
+      "end_date": "2027-12-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1021",
+      "unit_id": "u-401",
+      "member_id": "m-04",
+      "seats": 12,
+      "start_date": "2026-01-01",
+      "end_date": "2027-12-31",
+      "status": "ACTIVE"
+    },
+    {
+      "lease_id": "L-1022",
+      "unit_id": "u-403",
+      "member_id": "m-07",
+      "seats": 40,
+      "start_date": "2026-01-01",
+      "end_date": "2027-12-31",
+      "status": "ACTIVE"
+    }
+  ]
+}

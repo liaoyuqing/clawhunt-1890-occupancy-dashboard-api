@@ -1,0 +1,60 @@
+# 自动生成：python scripts/export_openapi.py
+openapi: "3.1.0"
+info:
+  title: 会员空间平台 · 管理驾驶舱出租率聚合服务
+  version: 1.0.0
+paths:
+  /healthz:
+    get:
+      summary: 健康检查
+      tags: ["ops"]
+      responses:
+        "200":
+          description: Successful Response
+  /api/dash/occupancy:
+    get:
+      summary: 出租率面板聚合数据（按工位口径）
+      tags: ["dashboard"]
+      parameters:
+        - name: site_id
+          in: query
+          required: true
+          description: 站点 UUID
+        - name: date
+          in: query
+          required: false
+          description: YYYY-MM-DD，缺省取服务器当日
+        - name: X-Dash-Actor
+          in: header
+          required: false
+        - name: X-Dash-Role
+          in: header
+          required: false
+      responses:
+        "200":
+          description: 统一信封包裹的出租率面板数据
+        "422":
+          description: Validation Error
+  /api/dash/occupancy/caliber:
+    get:
+      summary: 出租率口径目录（驾驶舱与业务员工作台共用）
+      tags: ["dashboard"]
+      parameters:
+        - name: X-Dash-Actor
+          in: header
+          required: false
+        - name: X-Dash-Role
+          in: header
+          required: false
+      responses:
+        "200":
+          description: Successful Response
+        "422":
+          description: Validation Error
+  /api/dash/occupancy/cache-stats:
+    get:
+      summary: 缓存命中情况（运维排查用）
+      tags: ["dashboard"]
+      responses:
+        "200":
+          description: Successful Response
